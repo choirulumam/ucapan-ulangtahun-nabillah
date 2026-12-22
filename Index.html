@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Untuk Nabillah Ramadhani • 23 Nov 2026 💙</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;600;700;800&family=Dancing+Script:wght@600;700&display=swap');
+
+    :root {
+      --dora-blue: #00A0E9;
+      --dora-dark: #0077b6;
+      --dora-red: #E60012;
+      --dora-gold: #FFD700;
+      --pink-soft: #ffe4ec;
+      --pink-hot: #e91e63;
+      --ink: #243447;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 15% 15%, rgba(255,255,255,0.45) 0%, transparent 35%),
+        radial-gradient(circle at 85% 25%, rgba(255,182,193,0.45) 0%, transparent 40%),
+        linear-gradient(160deg, #00A0E9 0%, #68cdf9 42%, #ffd6e4 100%);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .sky-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+    .drop {
+      position: absolute;
+      top: -12%;
+      animation: fall linear infinite;
+      opacity: 0.85;
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.08));
+    }
+    @keyframes fall {
+      0% { transform: translateY(-12vh) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(112vh) rotate(360deg); opacity: 0; }
+    }
+
+    #gate {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: linear-gradient(145deg, #0088cc, #00A0E9 55%, #ff9ebb);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    #gate.hide {
+      opacity: 0;
+      transform: scale(1.06);
+      pointer-events: none;
+    }
+    .gate-card {
+      width: 100%;
+      max-width: 430px;
+      background: rgba(255,255,255,0.96);
+      border-radius: 32px;
+      padding: 36px 26px;
+      text-align: center;
+      border: 4px solid #fff;
+      box-shadow: 0 24px 60px rgba(0, 60, 110, 0.35);
+    }
+    .pocket-badge {
+      display: inline-block;
+      background: #e6f6ff;
+      color: var(--dora-dark);
+      border: 2px solid var(--dora-blue);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      margin-bottom: 16px;
+    }
+    .bell-wrap {
+      width: 84px;
+      height: 84px;
+      margin: 0 auto 18px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #fff3a1, var(--dora-gold) 70%);
+      border: 4px solid #222;
+      position: relative;
+      animation: swing 2.2s ease-in-out infinite;
+    }
+    .bell-wrap::before {
+      content: "";
+      position: absolute;
+      left: -4px; right: -4px; top: 28px; height: 10px;
+      background: var(--dora-gold);
+      border-top: 3px solid #222;
+      border-bottom: 3px solid #222;
+    }
+    .bell-wrap::after {
+      content: "";
+      position: absolute;
+      left: 50%; top: 48px; transform: translateX(-50%);
+      width: 16px; height: 16px; border-radius: 50%; background: #222;
+    }
+    @keyframes swing {
+      0%, 100% { transform: rotate(-10deg); }
+      50% { transform: rotate(10deg); }
+    }
+    .gate-card h1 {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 28px;
+      color: var(--dora-dark);
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+    .gate-card p {
+      font-size: 15px;
+      color: #556;
+      margin-bottom: 24px;
+      line-height: 1.6;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--dora-red), #ff4b5c);
+      color: #fff;
+      border: none;
+      padding: 15px 30px;
+      border-radius: 999px;
+      font-family: 'Fredoka', sans-serif;
+      font-size: 17px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 12px 24px rgba(230, 0, 18, 0.32);
+      transition: transform 0.2s ease;
+    }
+    .btn-primary:active { transform: scale(0.95); }
+
+    /* Navigasi Atas: 1 baris ramping, bisa digeser di HP */
+    .topnav {
+      position: sticky;
+      top: 12px;
+      z-index: 30;
+      width: min(94%, 840px);
+      margin: 14px auto 0;
+      background: rgba(255,255,255,0.94);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(255,255,255,0.95);
+      border-radius: 999px;
+      padding: 8px 10px;
+      display: flex;
+      gap: 4px;
+      justify-content: flex-start;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      scrollbar-width: none;
+      box-shadow: 0 10px 26px rgba(0, 80, 140, 0.16);
+    }
+    .topnav::-webkit-scrollbar { display: none; }
+    .topnav a {
+      text-decoration: none;
+      color: var(--dora-dark);
+      font-weight: 800;
+      font-size: 12.5px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      transition: background 0.2s, color 0.2s;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .topnav a:hover { background: var(--dora-blue); color: #fff; }
+    @media (min-width: 640px) {
+      .topnav { justify-content: center; }
+    }
+
+    main {
+      position: relative;
+      z-index: 2;
+      width: min(94%, 780px);
+      margin: 22px auto 110px;
+      display: flex;
+      flex-direction: column;
+      gap: 26px;
+    }
+
+    section.panel {
+      background: rgba(255,255,255,0.94);
+      border-radius: 30px;
+      padding: 30px 24px;
+      border: 3px solid #fff;
+      box-shadow: 0 18px 42px rgba(0, 95, 165, 0.18);
+    }
+
+    .section-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #fff0f6;
+      color: var(--pink-hot);
+      border: 1.5px solid #ffc2d9;
+      padding: 5px 13px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    h2.sec-title {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 26px;
+      color: var(--dora-dark);
+      margin-bottom: 10px;
+    }
+
+    .lead { color: #526375; line-height: 1.7; font-size: 15.5px; }
+
+    /* Hero Banner */
+    section.panel.hero {
+      background: linear-gradient(135deg, #0088cc 0%, #00A0E9 52%, #ff7aa2 100%);
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+      border-color: rgba(255,255,255,0.95);
+    }
+    .hero .section-tag {
+      background: rgba(15, 39, 68, 0.28);
+      color: #fff;
+      border-color: rgba(255,255,255,0.45);
+    }
+    .hero h2.sec-title {
+      color: #fff;
+      font-size: 32px;
+      line-height: 1.15;
+      text-shadow: 0 2px 10px rgba(0, 50, 95, 0.25);
+    }
+    .hero .lead {
+      color: #ffffff;
+      text-shadow: 0 1px 6px rgba(0, 50, 95, 0.2);
+    }
+    .collar-strip {
+      margin-top: 22px;
+      height: 16px;
+      background: var(--dora-red);
+      border-radius: 999px;
+      border: 2.5px solid #222;
+      position: relative;
+    }
+    .collar-strip::after {
+      content: "";
+      position: absolute;
+      left: 50%; top: 50%;
+      transform: translate(-50%, -50%);
+      width: 34px; height: 34px;
+      border-radius: 50%;
+      background: var(--dora-gold);
+      border: 3px solid #222;
+    }
+
+    /* Kotak statistik tersusun vertikal */
+    .stats-grid {
+      margin-top: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .hero .stat-box {
+      background: rgba(15, 39, 68, 0.24);
+      border: 1.5px solid rgba(255,255,255,0.55);
+      border-radius: 20px;
+      padding: 15px 18px;
+      text-align: center;
+      color: #fff;
+    }
+    .stat-box strong { display: block; font-family: 'Fredoka', sans-serif; font-size: 21px; }
+    .stat-box span { font-size: 13px; opacity: 0.96; }
+
+    .gadgets-grid {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+    }
+    .gadget-card {
+      background: #f2faff;
+      border: 2px solid #bae6fd;
+      border-radius: 22px;
+      padding: 18px;
+      text-align: left;
+      cursor: pointer;
+      transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+    }
+    .gadget-card:hover { transform: translateY(-4px); border-color: var(--dora-blue); }
+    .gadget-card.active {
+      background: #fff0f6;
+      border-color: var(--pink-hot);
+      box-shadow: 0 10px 22px rgba(233, 30, 99, 0.14);
+    }
+    .gadget-emoji { font-size: 30px; margin-bottom: 8px; display: block; }
+    .gadget-card h3 { font-family: 'Fredoka', sans-serif; font-size: 18px; color: var(--dora-dark); margin-bottom: 4px; }
+    .gadget-card p { font-size: 13.5px; color: #556; line-height: 1.5; }
+    .gadget-output {
+      margin-top: 16px;
+      padding: 18px 20px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #e6f6ff, #fff0f6);
+      border-left: 5px solid var(--dora-blue);
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--ink);
+    }
+
+    .timeline {
+      margin-top: 18px;
+      border-left: 4px dashed var(--dora-blue);
+      padding-left: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .t-item {
+      position: relative;
+      background: #f8fcff;
+      border: 2px solid #dbeeff;
+      border-radius: 20px;
+      padding: 16px 18px;
+    }
+    .t-item::before {
+      content: "💙";
+      position: absolute;
+      left: -36px;
+      top: 14px;
+      background: #fff;
+      border-radius: 50%;
+      width: 26px; height: 26px;
+      display: grid; place-items: center;
+      font-size: 14px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    }
+    .t-date { font-size: 12px; font-weight: 800; color: var(--pink-hot); text-transform: uppercase; letter-spacing: 0.5px; }
+    .t-item h3 { font-family: 'Fredoka', sans-serif; font-size: 18px; color: var(--dora-dark); margin: 3px 0 6px; }
+    .t-item p { font-size: 14.5px; color: #4e6073; line-height: 1.65; }
+
+    .cake-box {
+      margin-top: 18px;
+      text-align: center;
+      background: linear-gradient(180deg, #f0f9ff 0%, #fff0f6 100%);
+      border: 2px dashed #ff9ebb;
+      border-radius: 26px;
+      padding: 28px 18px;
+    }
+    .cake {
+      width: 170px;
+      margin: 10px auto 18px;
+      position: relative;
+    }
+    .candles {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      margin-bottom: -4px;
+      position: relative;
+      z-index: 2;
+    }
+    .candle {
+      width: 12px;
+      height: 36px;
+      border-radius: 6px 6px 2px 2px;
+      background: repeating-linear-gradient(45deg, #fff, #fff 5px, var(--dora-blue) 5px, var(--dora-blue) 10px);
+      border: 1.5px solid #222;
+      position: relative;
+    }
+    .flame {
+      width: 14px;
+      height: 22px;
+      background: radial-gradient(circle at 50% 70%, #ff3b30, #ff9500 55%, #ffe600 95%);
+      border-radius: 50% 50% 50% 50% / 65% 65% 35% 35%;
+      position: absolute;
+      top: -23px;
+      left: 50%;
+      transform: translateX(-50%);
+      animation: flicker 0.35s infinite alternate;
+    }
+    .cake.blown .flame { display: none; }
+    @keyframes flicker {
+      from { transform: translateX(-50%) scale(0.92) rotate(-3deg); }
+      to { transform: translateX(-50%) scale(1.08) rotate(3deg); }
+    }
+    .layer-top {
+      height: 46px;
+      background: #ff8fb1;
+      border: 3px solid #222;
+      border-radius: 18px 18px 8px 8px;
+    }
+    .layer-bottom {
+      height: 56px;
+      margin-top: -4px;
+      background: var(--dora-blue);
+      border: 3px solid #222;
+      border-radius: 10px 10px 22px 22px;
+    }
+    .btn-secondary {
+      background: var(--dora-blue);
+      color: #fff;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-family: 'Fredoka', sans-serif;
+      font-size: 15px;
+      cursor: pointer;
+      box-shadow: 0 8px 18px rgba(0, 160, 233, 0.28);
+    }
+
+    /* Bingkai video ringkas & pas sesuai ukuran video */
+    section.panel#video-section {
+      padding: 26px 18px;
+    }
+    .video-frame {
+      margin: 16px auto 0;
+      width: fit-content;
+      max-width: 100%;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 4px solid var(--dora-blue);
+      background: transparent;
+      box-shadow: 0 12px 28px rgba(0, 95, 165, 0.2);
+    }
+    .video-frame video {
+      display: block;
+      width: auto;
+      max-width: 100%;
+      height: auto;
+      max-height: 440px;
+      object-fit: cover;
+    }
+    .video-frame.portrait video {
+      max-width: 260px;
+      max-height: 440px;
+    }
+    .video-caption {
+      margin-top: 12px;
+      text-align: center;
+      font-size: 13.5px;
+      color: #526375;
+    }
+
+    .letter-paper {
+      margin-top: 16px;
+      background: #fffdfd;
+      border: 2px solid #ffd1e1;
+      border-radius: 24px;
+      padding: 26px 22px;
+      font-family: 'Dancing Script', cursive;
+      font-size: 25px;
+      line-height: 1.55;
+      color: #2b3847;
+      box-shadow: inset 0 0 0 6px #f7fbff;
+      min-height: 220px;
+      white-space: pre-line;
+    }
+    .letter-actions {
+      margin-top: 14px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .vault-grid {
+      margin-top: 16px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+    }
+    .vault-btn {
+      background: #fff;
+      border: 2px solid var(--dora-blue);
+      color: var(--dora-dark);
+      border-radius: 18px;
+      padding: 14px 16px;
+      font-weight: 800;
+      font-size: 14px;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.2s;
+    }
+    .vault-btn.opened {
+      background: #fff0f6;
+      border-color: var(--pink-hot);
+      color: var(--pink-hot);
+    }
+    .vault-note {
+      margin-top: 14px;
+      padding: 16px 18px;
+      border-radius: 18px;
+      background: #f0f9ff;
+      border: 2px solid #bae6fd;
+      font-size: 15px;
+      line-height: 1.65;
+      display: none;
+    }
+
+    #music-fab {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 40;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      border: 3px solid var(--dora-blue);
+      background: #fff;
+      font-size: 24px;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.22);
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+    #music-fab.spin { animation: spin 5s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    footer {
+      text-align: center;
+      color: #fff;
+      font-weight: 700;
+      font-size: 13.5px;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      padding-bottom: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <audio id="bg-music" loop preload="auto">
+    <source src="musik.mp3" type="audio/mpeg" />
+  </audio>
+
+  <div class="sky-layer" id="sky-layer"></div>
+
+  <div id="gate">
+    <div class="gate-card">
+      <div class="pocket-badge">HARI INI • 23 NOV 2026</div>
+      <div class="bell-wrap"></div>
+      <h1>Selamat Ulang Tahun, Nabillah Ramadhani</h1>
+      <p>Hari ini tepat hari lahirmu. Ada cerita, alat ajaib Doraemon, kue ulang tahun, video, dan surat spesial yang baru saja dibuka untukmu.</p>
+      <button class="btn-primary" onclick="enterSite()">Buka &amp; Putar Musik 💙</button>
+    </div>
+  </div>
+
+  <nav class="topnav">
+    <a href="#hero">Beranda</a>
+    <a href="#gadgets">Alat Ajaib</a>
+    <a href="#timeline">Cerita</a>
+    <a href="#cake">Kue</a>
+    <a href="#video-section">Video</a>
+    <a href="#letter">Surat</a>
+    <a href="#vault">Doa</a>
+  </nav>
+
+  <main>
+    <section class="panel hero" id="hero">
+      <div class="section-tag">✨ Selamat Bertambah Usia</div>
+      <h2 class="sec-title">Happy Birthday,<br>Nabillah Ramadhani 💙</h2>
+      <p class="lead">
+        Selamat ulang tahun ya, sayang! Hari ini, <strong>23 November 2026</strong>, adalah hari yang paling pantas dirayakan karena dunia punya alasan untuk tersenyum: kelahiranmu.
+      </p>
+      <div class="stats-grid">
+        <div class="stat-box">
+          <strong>23 Nov 2026</strong>
+          <span>Hari Lahirmu Hari Ini</span>
+        </div>
+        <div class="stat-box">
+          <strong>∞ Kantong</strong>
+          <span>Doa Terbaik untukmu</span>
+        </div>
+        <div class="stat-box">
+          <strong>1 Tujuan</strong>
+          <span>Menjaga Senyummu</span>
+        </div>
+      </div>
+      <div class="collar-strip"></div>
+    </section>
+
+    <section class="panel" id="gadgets">
+      <div class="section-tag">🔔 Edisi Doraemon</div>
+      <h2 class="sec-title">Pilih Alat Ajaib untuk Nabillah</h2>
+      <p class="lead">Ketuk salah satu alat di bawah ini untuk melihat hadiah kecil di hari ulang tahunmu.</p>
+
+      <div class="gadgets-grid">
+        <button class="gadget-card active" onclick="pickGadget(0, this)">
+          <span class="gadget-emoji">🚪</span>
+          <h3>Pintu Ke Mana Saja</h3>
+          <p>Membawaku langsung ke sisimu hari ini.</p>
+        </button>
+        <button class="gadget-card" onclick="pickGadget(1, this)">
+          <span class="gadget-emoji">🚁</span>
+          <h3>Baling-Baling Bambu</h3>
+          <p>Mengantar mimpimu terbang makin tinggi.</p>
+        </button>
+        <button class="gadget-card" onclick="pickGadget(2, this)">
+          <span class="gadget-emoji">🍞</span>
+          <h3>Roti Kenangan</h3>
+          <p>Merekam tawa kita di 23 November 2026.</p>
+        </button>
+        <button class="gadget-card" onclick="pickGadget(3, this)">
+          <span class="gadget-emoji">🔦</span>
+          <h3>Senter Pengecil</h3>
+          <p>Mengecilkan semua beban di pundakmu.</p>
+        </button>
+      </div>
+
+      <div class="gadget-output" id="gadget-output">
+        <strong>Pintu Ke Mana Saja:</strong> Kalau pintunya ada di kantongku sekarang, aku mau langsung membuka pintu itu dan mengucapkan selamat ulang tahun tepat di depanmu.
+      </div>
+    </section>
+
+    <section class="panel" id="timeline">
+      <div class="section-tag">📖 Babak Cerita</div>
+      <h2 class="sec-title">Cerita di Hari Spesialmu</h2>
+      <div class="timeline">
+        <div class="t-item">
+          <div class="t-date">Awal Mula</div>
+          <h3>Saat Namamu Mulai Jadi Favorit</h3>
+          <p>Dari obrolan biasa sampai jadi sosok yang paling sering kucari kabarnya—kehadiranmu selalu membawa hangat yang beda.</p>
+        </div>
+        <div class="t-item">
+          <div class="t-date">Hari-Hari Ini</div>
+          <h3>Hal-Hal Kecil yang Bikin Jatuh Cinta</h3>
+          <p>Cara kamu bercerita, caramu tertawa, bahkan momen kecilmu sehari-hari selalu jadi bagian favoritku.</p>
+        </div>
+        <div class="t-item">
+          <div class="t-date">23 November 2026</div>
+          <h3>Selamat Ulang Tahun, Nabillah</h3>
+          <p>Di usia barumu hari ini, semoga langkahmu makin ringan, rezekimu makin luas, dan hatimu selalu dipenuhi ketenangan.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="cake">
+      <div class="section-tag">🎂 Kejutan Manis</div>
+      <h2 class="sec-title">Tiup Lilinnya, Nabillah!</h2>
+      <p class="lead">Pejamkan mata sebentar, ucapkan harapan ulang tahunmu hari ini, lalu tiup lilinnya.</p>
+
+      <div class="cake-box">
+        <div class="cake" id="cake-visual">
+          <div class="candles">
+            <div class="candle"><div class="flame"></div></div>
+            <div class="candle"><div class="flame"></div></div>
+            <div class="candle"><div class="flame"></div></div>
+          </div>
+          <div class="layer-top"></div>
+          <div class="layer-bottom"></div>
+        </div>
+        <button class="btn-secondary" id="blow-btn" onclick="toggleCandle()">Tiup Lilin Sekarang ✨</button>
+        <p id="cake-status" style="margin-top:14px; font-weight:700; color:#0077b6;">Lilin masih menyala — siap untuk harapan terbesarmu hari ini.</p>
+      </div>
+    </section>
+
+    <section class="panel" id="video-section">
+      <div class="section-tag">🎬 Layar Kenangan</div>
+      <h2 class="sec-title">Video Spesial untuk Nabillah</h2>
+      <p class="lead">Kado visual kecil yang kusiapkan khusus untuk merayakan ulang tahunmu hari ini.</p>
+
+      <div class="video-frame" id="video-frame">
+        <video id="special-video" controls preload="metadata" playsinline>
+          <source src="video-nabillah.mp4" type="video/mp4" />
+          Browser kamu belum mendukung pemutar video HTML5.
+        </video>
+      </div>
+      <p class="video-caption">
+        Tips: saat video ini diputar, musik latar otomatis dijeda agar suaranya tidak tabrakan.
+      </p>
+    </section>
+
+    <section class="panel" id="letter">
+      <div class="section-tag">💌 Surat Panjang</div>
+      <h2 class="sec-title">Untuk Kamu di 23 November 2026</h2>
+      <div class="letter-paper" id="letter-text"></div>
+      <div class="letter-actions">
+        <button class="btn-secondary" onclick="replayLetter()">Putar Ulang Ketikan</button>
+        <button class="btn-primary" onclick="burstEmojis(28)">Kirim Pelukan Biru 💙</button>
+      </div>
+    </section>
+
+    <section class="panel" id="vault">
+      <div class="section-tag">🎁 Kantong Rahasia</div>
+      <h2 class="sec-title">Buka 3 Amplop Doa Hari Ini</h2>
+      <div class="vault-grid">
+        <button class="vault-btn" onclick="openVault(0, this)">Amplop 1: Kesehatan &amp; Tenang</button>
+        <button class="vault-btn" onclick="openVault(1, this)">Amplop 2: Karier &amp; Mimpi</button>
+        <button class="vault-btn" onclick="openVault(2, this)">Amplop 3: Untuk Kita</button>
+      </div>
+      <div class="vault-note" id="vault-note"></div>
+    </section>
+  </main>
+
+  <footer>Selamat ulang tahun, Nabillah Ramadhani • 23 November 2026 💙</footer>
+
+  <button id="music-fab" onclick="toggleMusic()" title="Putar / Jeda Musik">🎵</button>
+
+  <script>
+    const DATA_KUSTOM = {
+      gadgets: [
+        "<strong>Pintu Ke Mana Saja:</strong> Kalau pintunya ada di kantongku sekarang, aku mau langsung membuka pintu itu dan mengucapkan selamat ulang tahun tepat di depanmu.",
+        "<strong>Baling-Baling Bambu:</strong> Selamat terbang makin tinggi di usia barumu—semoga semua rencana yang kamu susun pelan-pelan terwujud.",
+        "<strong>Roti Kenangan:</strong> Semoga hari ini, 23 November 2026, tercetak rapi sebagai salah satu hari paling membahagiakan di hidupmu.",
+        "<strong>Senter Pengecil:</strong> Hari ini nggak boleh ada beban besar. Semua cemasmu kita kecilkan dulu sampai kamu benar-benar lega."
+      ],
+      vaults: [
+        "Di hari lahirmu ini, aku mendoakan tubuhmu selalu sehat, pikiranmu jernih, dan hatimu selalu damai.",
+        "Semoga setiap usaha yang kamu jalani makin dimudahkan dan membawa hasil yang bikin kamu bangga pada diri sendiri.",
+        "Semoga di setiap 23 November berikutnya, aku masih bisa ikut merayakan ulang tahunmu dengan rasa sayang yang sama."
+      ],
+      letter: `Hai Nabillah Ramadhani,\n\nSelamat ulang tahun ya! Hari ini, 23 November 2026, aku cuma mau kamu tahu betapa berartinya kamu.\n\nTerima kasih sudah menjadi pribadi yang hangat, kuat, dan selalu berusaha memberikan yang terbaik. Di pertambahan usiamu hari ini, semoga semua doa yang selama ini kamu simpan diam-diam mulai menemukan jalannya.\n\nKalau hidup ibarat petualangan Doraemon dan Nobita, semoga kamu selalu dikelilingi orang-orang tulus, tawa yang jujur, dan tempat pulang yang menenangkan.\n\nHappy birthday, sayang. 💙`
+    };
+
+    const audio = document.getElementById('bg-music');
+    const fab = document.getElementById('music-fab');
+    const specialVideo = document.getElementById('special-video');
+    const videoFrame = document.getElementById('video-frame');
+    let playing = false;
+
+    specialVideo.addEventListener('loadedmetadata', () => {
+      if (specialVideo.videoWidth && specialVideo.videoHeight) {
+        if (specialVideo.videoHeight > specialVideo.videoWidth) {
+          videoFrame.classList.add('portrait');
+        } else {
+          videoFrame.classList.remove('portrait');
+        }
+      }
+    });
+
+    function enterSite() {
+      document.getElementById('gate').classList.add('hide');
+      fab.style.display = 'flex';
+      audio.play().then(() => {
+        playing = true;
+        fab.classList.add('spin');
+        fab.textContent = '🎵';
+      }).catch(() => {
+        playing = false;
+        fab.textContent = '🔇';
+      });
+      burstEmojis(24);
+      startTyping();
+    }
+
+    function toggleMusic() {
+      if (playing) {
+        audio.pause();
+        playing = false;
+        fab.classList.remove('spin');
+        fab.textContent = '🔇';
+      } else {
+        audio.play().then(() => {
+          playing = true;
+          fab.classList.add('spin');
+          fab.textContent = '🎵';
+        });
+      }
+    }
+
+    specialVideo.addEventListener('play', () => {
+      if (playing) {
+        audio.pause();
+        playing = false;
+        fab.classList.remove('spin');
+        fab.textContent = '🔇';
+      }
+    });
+
+    function pickGadget(idx, el) {
+      document.querySelectorAll('.gadget-card').forEach(c => c.classList.remove('active'));
+      el.classList.add('active');
+      document.getElementById('gadget-output').innerHTML = DATA_KUSTOM.gadgets[idx];
+      burstEmojis(8);
+    }
+
+    let blown = false;
+    function toggleCandle() {
+      const cake = document.getElementById('cake-visual');
+      const btn = document.getElementById('blow-btn');
+      const status = document.getElementById('cake-status');
+      blown = !blown;
+      if (blown) {
+        cake.classList.add('blown');
+        btn.textContent = 'Nyalakan Lilin Lagi 🕯️';
+        status.textContent = 'Hore! Semoga semua doa Nabillah di 23 November 2026 terkabul satu per satu 💙';
+        burstEmojis(35);
+      } else {
+        cake.classList.remove('blown');
+        btn.textContent = 'Tiup Lilin Sekarang ✨';
+        status.textContent = 'Lilin masih menyala — siap untuk harapan terbesarmu hari ini.';
+      }
+    }
+
+    let typingTimer = null;
+    function startTyping() {
+      clearInterval(typingTimer);
+      const target = document.getElementById('letter-text');
+      target.textContent = '';
+      let i = 0;
+      typingTimer = setInterval(() => {
+        target.textContent += DATA_KUSTOM.letter[i];
+        i++;
+        if (i >= DATA_KUSTOM.letter.length) clearInterval(typingTimer);
+      }, 28);
+    }
+    function replayLetter() { startTyping(); }
+
+    function openVault(idx, el) {
+      document.querySelectorAll('.vault-btn').forEach(b => b.classList.remove('opened'));
+      el.classList.add('opened');
+      const note = document.getElementById('vault-note');
+      note.style.display = 'block';
+      note.textContent = DATA_KUSTOM.vaults[idx];
+      burstEmojis(10);
+    }
+
+    const sky = document.getElementById('sky-layer');
+    const icons = ['💙', '🤍', '✨', '💖', '🔔', '🌸', '🎈'];
+    function spawnIcon() {
+      const d = document.createElement('div');
+      d.className = 'drop';
+      d.textContent = icons[Math.floor(Math.random() * icons.length)];
+      d.style.left = Math.random() * 100 + 'vw';
+      d.style.fontSize = (Math.random() * 14 + 14) + 'px';
+      d.style.animationDuration = (Math.random() * 4 + 4.5) + 's';
+      sky.appendChild(d);
+      setTimeout(() => d.remove(), 9000);
+    }
+    setInterval(spawnIcon, 520);
+    function burstEmojis(n) {
+      for (let i = 0; i < n; i++) setTimeout(spawnIcon, i * 45);
+    }
+
+    document.getElementById('letter-text').textContent = DATA_KUSTOM.letter;
+  </script>
+</body>
+</html>
